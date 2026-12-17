@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="./Styles/style.css">
+</head>
+<body>
+    <header>
+    <h1>TaskFlow</h1>
+    <nav>
+        <a href="#ajout">Ajouter</a>
+        <a href="#taches">Tâches</a>
+        <a href="#stats">Statistiques</a>
+    </nav>
+    </header>
+
+    <main>
+        <h2>Bienvenue, organisez votre journée</h2>
+
+    <form id="ajout" novalidate>
+        <label for="titre">Titre</label>
+        <input id="titre" type="text">
+        <label for="description">Description</label>
+        <textarea id="description" rows="3"></textarea>
+        <label for="priorite">Priorité</label>
+        <select id="priorite">
+            <option value="basse">Basse</option>
+            <option value="moyenne" selected>Moyenne</option>
+            <option value="haute">Haute</option>
+        </select>
+        <p id="erreur" role="alert"></p>
+        <button type="submit">Ajouter</button>
+    </form>
+
+    <section id="taches">
+        <div class="filtres">
+            <button type="button" data-filtre="toutes" class="actif">Toutes</button>
+            <button type="button" data-filtre="attente">En attente</button>
+            <button type="button" data-filtre="terminees">Terminées</button>
+        </div>
+        <p id="vide"></p>
+        <div id="liste"></div>
+    </section>
+</main>
+
+<aside id="stats">
+    <p>Total <strong id="total">0</strong></p>
+    <p>Terminées <strong id="finies">0</strong></p>
+    <p>En attente <strong id="attente">0</strong></p>
+</aside>
+
+<script src="./Scripts/script.js"></script>
+
+<footer>&copy; 2026-TaskFlow, Application de gestion des tâches.</footer>
+
+
+</body>
+</html>
